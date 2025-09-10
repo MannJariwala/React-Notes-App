@@ -16,7 +16,7 @@ A simple notes app built with React that allows users to create, update, and del
 
 ## ⚙️ Installation
 
-git clone https://github.com/your-username/notes-app.git
+git clone https://github.com/MannJariwala/React-Notes-App.git
 cd notes-app
 npm install
 npm run dev
